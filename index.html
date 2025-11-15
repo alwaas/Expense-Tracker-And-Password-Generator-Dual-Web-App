@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker + Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    Expense Tracker + Password Generator
+    <button id="darkToggle">🌙</button>
+</header>
+
+<div class="nav-buttons">
+    <button onclick="showSection('expense')">Expense Tracker</button>
+    <button onclick="showSection('password')">Password Generator</button>
+</div>
+
+<!-- EXPENSE TRACKER SECTION -->
+<section id="expense" class="section active-section">
+    <h2>Expense Tracker</h2>
+
+    <div class="input-row">
+        <input type="text" id="expName" placeholder="Expense Name">
+        <input type="number" id="expAmount" placeholder="Amount">
+        <button onclick="addExpense()">Add</button>
+    </div>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <ul id="expenseList"></ul>
+</section>
+
+<!-- PASSWORD GENERATOR SECTION -->
+<section id="password" class="section">
+    <h2>Password Generator</h2>
+
+    <div class="pass-box">
+        <input type="text" id="passwordOutput" placeholder="Generated Password">
+        <button onclick="generatePassword()">Generate</button>
+        <button onclick="copyPassword()">Copy</button>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
